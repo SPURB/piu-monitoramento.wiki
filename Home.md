@@ -1,1 +1,1 @@
-Welcome to the piu-monitoramento wiki!
+Documentação de componentes.
